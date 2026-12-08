@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ACT UP MASK UP | 2025"
+title: "ACT UP MASK UP | 2024"
 author: "art estes"
 categories: portfolio
 tags: [portfolio, sample]
