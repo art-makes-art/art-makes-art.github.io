@@ -9,6 +9,8 @@ image: broken-glass-2.jpg
 
 ### Acrylic on canvas | 24" x 36"
 
+<br>
+
 On the day I finished this piece, its title and meanings were revealed to me, loud and clear.
 
 Overnight, I'd dreamt that I was at the bottom of a large pool. I was alone. I was singing and breathing underwater, with a peaceful ease. Suddenly, I was pulled from the water by my mother. We fought, screamed, and I threw a glass mason jar at the corner of the walls, where it shattered.
@@ -28,3 +30,5 @@ While Lorde has shared that 'Broken Glass' is primarily about their experiences 
 A few of the alternate names I'd been toying around with for this painting included 'Blues in Transition' or 'Deep (Sea)ted,' alluding to all that we assume to be deep seated within us -- our fears, our personalities, our genders, our fates, perhaps -- but which may be more fluid than we've been led (or  than we'd like) to believe. 
 
 Ultimately, this painting speaks to illusions. Who was she? Who were you? What was real? It speaks to something rigid containing within it something fluid, or vice versa. It speaks to the blues of hormonal transition, baked into my body in more ways than one. It speaks to the colors of my childhood bedroom walls, a safety amidst turbulent waters. It speaks to the messy liquid trapped inside a punctured mason jar. It speaks to the need to hit back, to throw the glass directly at the wall, let it shatter. No going back. It speaks to the broken glass becoming sand -- something that gives life, a rebirth, a piece of art. It speaks to the power in rock bottom, on the margins, on the pool floor, meditating with hands on knees, 13 feet below the surface, breathing just fine without all they claim is air.
+
+<br>
