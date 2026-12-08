@@ -10,7 +10,7 @@ permalink: /cv
 
 > *Curated by Zoë Lynn, A Place of Our Very Own* will be a group exhibition centering local LGBTQIA+ artists.
 
-> My piece <a href="https://art-makes-art.github.io/act-up-mask-up"  style="color:#999,text-decoration:solid;">*ACT UP MASK UP*</a> (2024) and a poem *'Lead Me'* (2025) will be featured in the exhibition.<br/>
+> My piece <a href="https://art-makes-art.github.io/act-up-mask-up"  style="color:#999,text-decoration:solid;" color=#999>*ACT UP MASK UP*</a> (2024) and a poem *'Lead Me'* (2025) will be featured in the exhibition.<br/>
 
 
 
