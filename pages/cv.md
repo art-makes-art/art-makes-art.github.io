@@ -4,6 +4,12 @@ title: cv
 permalink: /cv
 ---
 
+
+<div style="margin-top: 3em; margin-bottom: 3em;">
+This content block has significant vertical spacing
+for visual separation.
+
+
 ### **EXHIBITIONS**
 
 ***A Place of Our Very Own*** -- Boxelder Community Room and Gallery   &nbsp;\| &nbsp;Feb 2027
@@ -13,6 +19,7 @@ permalink: /cv
 
 > My piece <a href="https://art-makes-art.github.io/act-up-mask-up"  style="text-decoration:none;">*ACT UP MASK UP*</a> (2024) and a poem *'Lead Me'* (2025) will be featured in the exhibition.<br/>
 
+</div>
 
 
 ### **PUBLICATIONS**
