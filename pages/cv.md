@@ -8,9 +8,9 @@ permalink: /cv
 
 ***A Place of Our Very Own -- Boxelder Community Room and Gallery [February 2027]***
 
-> *A Place of Our Very Own* will be a group exhibition, curated by Zoë Lynn, centering local LGBTQIA+ artists.
+> *Curated by Zoë Lynn, A Place of Our Very Own* will be a group exhibition centering local LGBTQIA+ artists.
 
-> My piece [*ACT UP MASK UP*](https://art-makes-art.github.io/act-up-mask-up) (2024) and a poem 'Lead Me' (2026) will be featured in the exhibition.<br/>
+> My piece [*ACT UP MASK UP*](https://art-makes-art.github.io/act-up-mask-up) (2024) and a poem *'Lead Me'* (2025) will be featured in the exhibition.<br/>
 
 
 
@@ -29,9 +29,9 @@ permalink: /cv
 ***[‘Brilliant at survival’ -- Long Covid afflicts trans and bi patients at highest rates](https://clearhealthcosts.com/blog/2024/02/long-covid-challenges-trans-bisexual-lgbtq-patients/)*** [Feb 2024]
 
 
-> Written by Mary Steffenhagen, published by *Clear Health Costs*
+> Written by Mary Steffenhagen, published by *Clear Health Costs*.
 
-> First edition of ACT UP MASK UP posters featured
+> Featuring first edition of ACT UP MASK UP posters.
 
 
 
