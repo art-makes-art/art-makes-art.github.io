@@ -35,3 +35,6 @@ permalink: /cv
 
 
 
+
+<a href="https://clearhealthcosts.com/blog/2024/02/long-covid-challenges-trans-bisexual-lgbtq-patients/"  style="text-decoration:none;">testing!</a>
+
