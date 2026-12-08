@@ -6,7 +6,7 @@ permalink: /cv
 
 ### Upcoming Exhibitions
 
-<span style="color:#999">
+<span style="color:red">
 ***A Place of Our Very Own -- Boxelder Community Room and Gallery [February 2027]***
 
 > *A Place of Our Very Own* will be a group exhibition, curated by Zoë Lynn, centering local LGBTQIA+ artists.
