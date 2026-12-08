@@ -4,7 +4,7 @@ title: cv
 permalink: /cv
 ---
 
-### **Upcoming Exhibitions**
+### **EXHIBITIONS**
 
 ***A Place of Our Very Own*** -- Boxelder Community Room and Gallery   &ensp;\| &nbsp;Feb 2027
 
@@ -15,7 +15,7 @@ permalink: /cv
 
 
 
-### **Publications**
+### **PUBLICATIONS**
 
 ***<a href="https://linktr.ee/act_up_mask_up"  style="text-decoration:none;">ACT UP MASK UP</a>*** &ensp; \| &nbsp;2024 -- 2025
 
@@ -25,7 +25,7 @@ permalink: /cv
 
 
 
-### **Press**
+### **PRESS**
 
 
 ***<a href="https://clearhealthcosts.com/blog/2024/02/long-covid-challenges-trans-bisexual-lgbtq-patients/"  style="text-decoration:none;">‘Brilliant at survival’ -- Long Covid afflicts trans and bi patients at highest rates </a>*** &ensp; \| &nbsp;Feb 2024
