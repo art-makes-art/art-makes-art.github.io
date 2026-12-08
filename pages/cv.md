@@ -16,7 +16,7 @@ permalink: /cv
 
 ### Publications
 
-**<a href="https://linktr.ee/act_up_mask_up"  style="color: red, text-decoration:none, color:red;">ACT UP MASK UP</a>\| Jan 2024 - Present***
+***<a href="https://linktr.ee/act_up_mask_up"  style="color: red, text-decoration:none, color:red;">ACT UP MASK UP</a>\| Jan 2024 - Present***
 
 > Self-published free infographics, zines, posters created (+ additional external resources linked) for the community. Focusing on the ongoing sociopolitical and public health crisis that is (Long) COVID.<br/>
 
