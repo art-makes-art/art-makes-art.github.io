@@ -6,16 +6,16 @@ permalink: /cv
 
 ### Upcoming Exhibitions
 
-<span style="color:red">
 ***A Place of Our Very Own -- Boxelder Community Room and Gallery [February 2027]***
 
 > *A Place of Our Very Own* will be a group exhibition, curated by Zoë Lynn, centering local LGBTQIA+ artists.
 
-> My piece [*ACT UP MASK UP*](https://art-makes-art.github.io/act-up-mask-up, text-decoration: none) (2024) and a poem 'Lead Me' (2026) will be featured in the exhibition.<br/>
+> My piece [*ACT UP MASK UP*](https://art-makes-art.github.io/act-up-mask-up) (2024) and a poem 'Lead Me' (2026) will be featured in the exhibition.<br/>
 
-</span>
+
 
 ### Publications
+
 
 ***[ACT UP MASK UP](https://linktr.ee/act_up_mask_up) [Jan 2024 - Present]***
 
@@ -24,6 +24,7 @@ permalink: /cv
 
 
 ### Press
+
 
 ***[‘Brilliant at survival’ -- Long Covid afflicts trans and bi patients at highest rates](https://clearhealthcosts.com/blog/2024/02/long-covid-challenges-trans-bisexual-lgbtq-patients/)*** [Feb 2024]
 
