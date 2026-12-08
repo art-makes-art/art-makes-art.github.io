@@ -6,7 +6,7 @@ permalink: /cv
 
 ### Upcoming Exhibitions
 
-***A Place of Our Very Own -- Boxelder Community Room and Gallery \| February 2027***
+***A Place of Our Very Own*** -- **Boxelder Community Room and Gallery \| February 2027**
 
 > *Curated by Zoë Lynn, A Place of Our Very Own* will be a group exhibition centering local LGBTQIA+ artists.
 
@@ -16,7 +16,7 @@ permalink: /cv
 
 ### Publications
 
-***<a href="https://linktr.ee/act_up_mask_up"  style="color: red, text-decoration:none, color:red;">ACT UP MASK UP</a>\| Jan 2024 - Present***
+***<a href="https://linktr.ee/act_up_mask_up"  style="color: red, text-decoration:none, color:red;">ACT UP MASK UP</a>*** **\| Jan 2024 - Present**
 
 > Self-published free infographics, zines, posters created (+ additional external resources linked) for the community. Focusing on the ongoing sociopolitical and public health crisis that is (Long) COVID.<br/>
 
@@ -25,7 +25,7 @@ permalink: /cv
 ### Press
 
 
-***<a href="https://clearhealthcosts.com/blog/2024/02/long-covid-challenges-trans-bisexual-lgbtq-patients/"  style="text-decoration:none;">‘Brilliant at survival’ -- Long Covid afflicts trans and bi patients at highest rates</a> \| Feb 2024***
+***<a href="https://clearhealthcosts.com/blog/2024/02/long-covid-challenges-trans-bisexual-lgbtq-patients/"  style="text-decoration:none;">‘Brilliant at survival’ -- Long Covid afflicts trans and bi patients at highest rates</a>*** **\| Feb 2024**
 
 > Written by Mary Steffenhagen, published by *Clear Health Costs*.
 
