@@ -7,7 +7,7 @@ tags: [portfolio,sample]
 image: pale-blue-dot-01.jpg
 ---
 
-### Acrylic on canvas | 24" x 20"
+### Acrylic on canvas | 20" x 24"
 
 <br>
 
