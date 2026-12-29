@@ -24,7 +24,8 @@ In 2026, I wrote the following essay, entitled "The Time-Buying Economy" (unpubl
 <br>
 
 *The Time-Buying Economy*
-*by Art Estes*
+
+by Art Estes
 
 <br>
 
