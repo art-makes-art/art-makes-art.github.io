@@ -68,4 +68,6 @@ by Art Estes
 
 > [4] Reference to "The Faggots & Their Friends Between Revolutions" by Larry Mitchell.
 
+<br>
+
 
